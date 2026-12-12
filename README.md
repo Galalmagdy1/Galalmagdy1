@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:3DDC84,50:0B7A75,100:073042&height=230&section=header&text=Eng.%20Galal%20Magdy&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Android%20Developer%20%C2%B7%20Kotlin%20%C2%B7%20Jetpack%20Compose&descSize=20&descAlignY=60" width="100%" alt="Eng. Galal Magdy"/>
 
 <a href="https://github.com/Galalmagdy1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=3DDC84&center=true&vCenter=true&width=700&height=45&lines=Hi+%F0%9F%91%8B%2C+I'm+Eng.+Galal+Magdy;Android+Developer+Intern+%40+Fawry+%F0%9F%9A%80;I+build+clean%2C+fast+%26+beautiful+mobile+apps;Kotlin+%7C+Jetpack+Compose+%7C+MVVM+%7C+Firebase;Open+to+work+%E2%80%94+let's+build+something+great+%F0%9F%A4%9D" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=3DDC84&center=true&vCenter=true&width=700&height=45&lines=Hi+%F0%9F%91%8B%2C+I'm+Eng.+Galal+Magdy;Ex-Android+Intern+%40+Fawry+%F0%9F%8F%A2;I+build+clean%2C+fast+%26+beautiful+mobile+apps;Kotlin+%7C+Jetpack+Compose+%7C+MVVM+%7C+Firebase;Open+to+work+%E2%80%94+let's+build+something+great+%F0%9F%A4%9D" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
@@ -14,7 +14,7 @@
 
 <br/>
 
-![Open to Work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to-Internships%20%26%20Junior%20Roles-3DDC84?style=flat-square)
+![Open to Work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Work-Junior%20Android%20Developer-3DDC84?style=for-the-badge)
 ![Location](https://img.shields.io/badge/%F0%9F%93%8D%20Giza%2C%20Egypt-073042?style=flat-square)
 ![Views](https://komarev.com/ghpvc/?username=Galalmagdy1&label=Profile%20Views&color=3DDC84&style=flat-square)
 
@@ -30,7 +30,7 @@
 
 I'm a **Computer Science student (4th year @ MUST)** and a **Junior Android Developer** who enjoys turning ideas into polished, production-minded apps.
 
-- 🏢 **Android Developer Intern @ [Fawry](https://fawry.com)** — Kotlin, Jetpack Compose, MVVM
+- 🏢 Completed an **Android Developer Internship @ [Fawry](https://fawry.com)** (05/2026 – 07/2026) — Kotlin, Jetpack Compose, MVVM
 - 🎓 Graduate of **Digital Egypt Pioneers Initiative (DEPI)** — Native Android track
 - 👥 **Led a team of 5** to deliver the graduation project *Netfrix*
 - 🎨 I design in **Figma** first, then ship it in code
@@ -63,7 +63,7 @@ class Galal : AndroidDeveloper {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,firebase,figma,git,github,docker,linux,py,cpp,mysql,postman,gradle&perline=7" alt="skills"/>
+<img src="https://skillicons.dev/icons?i=kotlin,java,cs,androidstudio,firebase,figma,git,github,docker,linux,py,cpp,mysql,postman,gradle&perline=7" alt="skills"/>
 
 </div>
 
@@ -86,7 +86,7 @@ class Galal : AndroidDeveloper {
 <summary><b>⚙️ Core Concepts & Tools</b></summary>
 <br/>
 
-`OOP` · `Data Structures & Algorithms` · `RESTful APIs` · `Clean Code` · `Software Testing` · `Networking Fundamentals` · `Machine Learning Basics` · `Front-End Web` · `Docker` · `Postman` · `Ubuntu`
+`C# / .NET (WinForms)` · `OOP` · `Data Structures & Algorithms` · `RESTful APIs` · `Clean Code` · `Software Testing` · `Networking Fundamentals` · `Machine Learning Basics` · `Front-End Web` · `Docker` · `Postman` · `Ubuntu`
 
 </details>
 
@@ -148,7 +148,7 @@ class Galal : AndroidDeveloper {
 ---
 
 ### ✅ Taskify — Team Task & Project Management (Desktop)
-> A Windows desktop app to plan tasks with priorities and deadlines, work on shared team projects, and track progress with live charts and reports.
+> A **C#** Windows desktop app to plan tasks with priorities and deadlines, work on shared team projects, and track progress with live charts and reports.
 
 <div align="center">
 <img src="assets/taskify-dashboard.png" alt="Taskify dashboard" width="88%"/>
@@ -177,6 +177,8 @@ class Galal : AndroidDeveloper {
 
 <br/>
 
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Windows Forms](https://img.shields.io/badge/Windows%20Forms-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![TCP](https://img.shields.io/badge/TCP%20Sockets-073042?style=flat-square)
 ![Database](https://img.shields.io/badge/Database-4479A1?style=flat-square&logo=postgresql&logoColor=white)
@@ -235,7 +237,7 @@ class Galal : AndroidDeveloper {
 
 <div align="center">
 
-**Looking for an Android developer who ships clean, user-friendly apps? Let's talk!**
+**🟢 I'm actively looking for a Junior Android Developer role. If you need someone who ships clean, user-friendly apps — let's talk!**
 
 <a href="https://www.linkedin.com/in/galal-magdy1"><img src="https://img.shields.io/badge/LinkedIn-galal--magdy1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:galalmagdygalal2005@gmail.com"><img src="https://img.shields.io/badge/Gmail-galalmagdygalal2005-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
